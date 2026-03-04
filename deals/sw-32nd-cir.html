@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>TBD SW 32nd Cir, Ocala, FL 34473 — Ronin Realty Group</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:'Outfit',sans-serif;background:#f7f5f2;color:#0c1220;max-width:680px;margin:0 auto;min-height:100vh}
+.header{background:linear-gradient(135deg,#0c1220,#1a3a5c);padding:20px 24px 24px;position:relative;overflow:hidden}
+.header::after{content:'';position:absolute;bottom:0;left:0;right:0;height:3px;background:linear-gradient(90deg,#8b6914,#c5961e,#dab44d)}
+.brand-name{font-family:'Cormorant Garamond',serif;font-size:15px;font-weight:700;color:white;letter-spacing:2px;text-transform:uppercase}
+.brand-tag{font-size:9px;color:rgba(255,255,255,0.5);letter-spacing:2px;text-transform:uppercase;margin-bottom:16px;display:block}
+.deal-badge{display:inline-block;background:#e8f5ec;color:#1a7a3a;font-size:11px;font-weight:700;letter-spacing:2px;text-transform:uppercase;padding:4px 12px;border-radius:20px;margin-bottom:10px}
+.deal-address{font-family:'Cormorant Garamond',serif;font-size:26px;font-weight:700;color:white;line-height:1.2;margin-bottom:4px}
+.deal-sub{font-size:12px;color:rgba(255,255,255,0.55);letter-spacing:1px}
+.price-bar{background:#c5961e;padding:14px 24px;display:flex;align-items:center;justify-content:space-between}
+.price-label{font-size:11px;font-weight:600;letter-spacing:2px;text-transform:uppercase;color:rgba(255,255,255,0.85)}
+.price-amount{font-family:'Cormorant Garamond',serif;font-size:32px;font-weight:700;color:white}
+.price-status{font-size:11px;font-weight:700;background:rgba(255,255,255,0.2);color:white;padding:4px 12px;border-radius:12px}
+.section{padding:20px 20px 0}
+.section-title{font-size:10px;font-weight:700;letter-spacing:2px;text-transform:uppercase;color:#8a9ab0;margin-bottom:12px;padding-bottom:8px;border-bottom:1px solid #e8eaed}
+.spec-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:20px}
+.spec-card{background:white;border-radius:10px;padding:14px;box-shadow:0 1px 4px rgba(0,0,0,0.07)}
+.spec-card.full{grid-column:1/-1;border-left:3px solid #1a7a3a}
+.spec-label{font-size:10px;font-weight:600;letter-spacing:1.5px;text-transform:uppercase;color:#8a9ab0;margin-bottom:4px}
+.spec-value{font-size:15px;font-weight:600;color:#0c1220;line-height:1.3}
+.highlights{background:white;border-radius:10px;padding:16px;box-shadow:0 1px 4px rgba(0,0,0,0.07);margin-bottom:20px}
+.highlights ul{list-style:none;display:flex;flex-direction:column;gap:8px}
+.highlights li{font-size:14px;padding-left:20px;position:relative;line-height:1.4}
+.highlights li::before{content:'✓';position:absolute;left:0;color:#1a7a3a;font-weight:700;font-size:13px}
+.comp-row{background:white;border-radius:8px;padding:12px 14px;margin-bottom:8px;box-shadow:0 1px 3px rgba(0,0,0,0.06)}
+.comp-text{font-size:13px;color:#0c1220;line-height:1.5}
+.map-link{display:flex;align-items:center;gap:10px;background:white;border-radius:10px;padding:14px 16px;text-decoration:none;color:#1a3a5c;font-size:14px;font-weight:600;margin-bottom:20px;box-shadow:0 1px 4px rgba(0,0,0,0.07)}
+.other-deal{background:white;border-radius:10px;padding:16px;box-shadow:0 1px 4px rgba(0,0,0,0.07);margin-bottom:20px;display:flex;align-items:center;justify-content:space-between;text-decoration:none;color:#0c1220}
+.other-label{font-size:10px;font-weight:700;letter-spacing:1.5px;text-transform:uppercase;color:#8a9ab0;margin-bottom:4px}
+.other-addr{font-size:14px;font-weight:600}
+.other-price{font-size:13px;color:#1a3a5c}
+.other-arrow{font-size:20px;color:#c5961e}
+.cta-section{padding:20px;padding-bottom:40px}
+.cta-card{background:linear-gradient(135deg,#0c1220,#1a3a5c);border-radius:14px;padding:24px;text-align:center;position:relative;overflow:hidden}
+.cta-card::before{content:'';position:absolute;top:0;left:0;right:0;height:3px;background:linear-gradient(90deg,#8b6914,#c5961e,#dab44d)}
+.cta-title{font-family:'Cormorant Garamond',serif;font-size:24px;font-weight:700;color:white;margin-bottom:6px}
+.cta-sub{font-size:13px;color:rgba(255,255,255,0.6);margin-bottom:20px}
+.cta-btn{display:block;background:#c5961e;color:white;text-decoration:none;font-size:15px;font-weight:700;padding:14px 24px;border-radius:8px;margin-bottom:10px}
+.cta-btn.secondary{background:rgba(255,255,255,0.1);border:1px solid rgba(255,255,255,0.2);font-size:13px;padding:12px 24px}
+.contact-info{margin-top:16px;font-size:12px;color:rgba(255,255,255,0.45);line-height:1.8}
+</style>
+</head>
+<body>
+<div class="header">
+  <div class="brand-name">Ronin Realty Group</div>
+  <span class="brand-tag">Off-Market Land · Marion County FL</span>
+  <div class="deal-badge">DIAMOND LOT — UNDER CONTRACT</div>
+  <div class="deal-address">TBD SW 32nd Cir, Ocala, FL 34473</div>
+  <div class="deal-sub">Marion Oaks · Marion County, Florida</div>
+</div>
+<div class="price-bar">
+  <div>
+    <div class="price-label">Asking Price</div>
+    <div class="price-amount">$49,500</div>
+  </div>
+  <div class="price-status">MOVE FAST</div>
+</div>
+<div class="section">
+  <div class="section-title">Property Details</div>
+  <div class="spec-grid">
+    <div class="spec-card"><div class="spec-label">Lot Size</div><div class="spec-value">0.50 acres</div></div>
+    <div class="spec-card"><div class="spec-label">Zoning</div><div class="spec-value">R-1 Residential</div></div>
+    <div class="spec-card full"><div class="spec-label">Utilities</div><div class="spec-value">Water ✓  Electric ✓  Sewer ✓</div></div>
+    <div class="spec-card"><div class="spec-label">Due Diligence</div><div class="spec-value">15 business days</div></div>
+    <div class="spec-card"><div class="spec-label">Close Timeline</div><div class="spec-value">45 Days</div></div>
+  </div>
+</div>
+<div class="section">
+  <div class="section-title">Why This Lot</div>
+  <div class="highlights"><ul></ul></div>
+</div>
+<div class="section">
+  <div class="section-title">Comparable Sales</div>
+  
+  <div style="height:20px"></div>
+</div>
+<div class="section">
+  <div class="section-title">Location</div>
+  <a class="map-link" href="https://maps.google.com/?q=TBD+SW+32nd+Cir,+Ocala,+FL+34473" target="_blank">📍 View on Google Maps</a>
+</div>
+<div class="section">
+  <div class="section-title">Also Available</div>
+  <a class="other-deal" href="/deals/sw-88th-ct.html">
+    <div><div class="other-label">Second Lot</div><div class="other-addr">TBD SW 88th Ct, Ocala FL</div><div class="other-price">$40,000 · GOLD</div></div>
+    <div class="other-arrow">→</div>
+  </a>
+</div>
+<div class="cta-section">
+  <div class="cta-card">
+    <div class="cta-title">Ready to Move?</div>
+    <div class="cta-sub">First serious buyer wins. No tire kickers.</div>
+    <a class="cta-btn" href="tel:+13476809647">📞 Call (347) 680-9647</a>
+    <a class="cta-btn" href="sms:+13476809647">💬 Text Jim Now</a>
+    <a class="cta-btn secondary" href="mailto:jamesgalvin@roninrealtygroup.com">✉️ Email Jim</a>
+    <div class="contact-info">Jim Galvin · Ronin Realty Group<br>jamesgalvin@roninrealtygroup.com</div>
+  </div>
+</div>
+</body></html>

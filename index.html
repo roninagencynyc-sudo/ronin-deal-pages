@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Active Deals — Ronin Realty Group</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:'Outfit',sans-serif;background:#f7f5f2;color:#0c1220;max-width:680px;margin:0 auto;min-height:100vh}
+.header{background:linear-gradient(135deg,#0c1220,#1a3a5c);padding:28px 24px;position:relative}
+.header::after{content:'';position:absolute;bottom:0;left:0;right:0;height:3px;background:linear-gradient(90deg,#8b6914,#c5961e,#dab44d)}
+.brand{font-family:'Cormorant Garamond',serif;font-size:18px;font-weight:700;color:white;letter-spacing:2px;text-transform:uppercase}
+.tagline{font-size:10px;color:rgba(255,255,255,0.5);letter-spacing:2px;text-transform:uppercase;margin-bottom:20px;display:block}
+.page-title{font-family:'Cormorant Garamond',serif;font-size:32px;font-weight:700;color:white}
+.page-sub{font-size:13px;color:rgba(255,255,255,0.55);margin-top:4px}
+.deals{padding:20px;display:flex;flex-direction:column;gap:14px}
+.deal-card{background:white;border-radius:12px;overflow:hidden;box-shadow:0 2px 8px rgba(0,0,0,0.08);text-decoration:none;color:#0c1220;display:block}
+.deal-top{padding:16px 18px}
+.deal-badge{display:inline-block;font-size:10px;font-weight:700;letter-spacing:1.5px;text-transform:uppercase;padding:3px 10px;border-radius:20px;margin-bottom:8px}
+.diamond-badge{background:#e8f5ec;color:#1a7a3a}
+.gold-badge{background:#fef9e7;color:#8b6914}
+.deal-addr{font-family:'Cormorant Garamond',serif;font-size:20px;font-weight:700;margin-bottom:4px}
+.deal-sub{font-size:12px;color:#8a9ab0;margin-bottom:10px}
+.deal-specs{display:flex;gap:8px;flex-wrap:wrap}
+.deal-spec{font-size:12px;color:#3d4f63;background:#f7f5f2;padding:4px 10px;border-radius:6px}
+.deal-footer{background:#1a3a5c;padding:12px 18px;display:flex;justify-content:space-between;align-items:center}
+.deal-price{font-family:'Cormorant Garamond',serif;font-size:24px;font-weight:700;color:white}
+.deal-cta{font-size:12px;font-weight:600;color:#c5961e;letter-spacing:1px}
+.footer{padding:24px;text-align:center;font-size:12px;color:#8a9ab0;line-height:1.8}
+</style>
+</head>
+<body>
+<div class="header">
+  <div class="brand">Ronin Realty Group</div>
+  <span class="tagline">Marion County · Off-Market Land</span>
+  <div class="page-title">Active Deals</div>
+  <div class="page-sub">2 lots available · First buyer wins</div>
+</div>
+<div class="deals">
+  <a class="deal-card" href="/deals/sw-32nd-cir.html">
+    <div class="deal-top">
+      <div class="deal-badge diamond-badge">DIAMOND — All Utilities</div>
+      <div class="deal-addr">TBD SW 32nd Cir</div>
+      <div class="deal-sub">Marion Oaks Unit 6 · Ocala, FL 34473</div>
+      <div class="deal-specs">
+        <span class="deal-spec">0.50 acres</span>
+        <span class="deal-spec">Water + Electric + Sewer</span>
+        <span class="deal-spec">R-1 Residential</span>
+      </div>
+    </div>
+    <div class="deal-footer"><div class="deal-price">$49,500</div><div class="deal-cta">View Details →</div></div>
+  </a>
+  <a class="deal-card" href="/deals/sw-88th-ct.html">
+    <div class="deal-top">
+      <div class="deal-badge gold-badge">GOLD — Buildable</div>
+      <div class="deal-addr">TBD SW 88th Ct</div>
+      <div class="deal-sub">Marion Oaks Unit 11 · Ocala, FL 34481</div>
+      <div class="deal-specs">
+        <span class="deal-spec">0.29 acres</span>
+        <span class="deal-spec">Water + Electric</span>
+        <span class="deal-spec">Septic Required</span>
+      </div>
+    </div>
+    <div class="deal-footer"><div class="deal-price">$40,000</div><div class="deal-cta">View Details →</div></div>
+  </a>
+</div>
+<div class="footer">Jim Galvin · Ronin Realty Group<br>(347) 680-9647 · jamesgalvin@roninrealtygroup.com</div>
+</body></html>
